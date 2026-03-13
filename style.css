@@ -1,0 +1,111 @@
+/* importaciones */
+@font-face {
+  font-family: "brado_quena";
+  src: url("./BradoQuena-Regular.ttf") format("truetype");
+}
+
+/* resetCss */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "brado_quena", Arial, Helvetica, sans-serif;
+}
+
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+ul li a {
+  text-decoration: none;
+}
+
+/* clases */
+.orientacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo_header {
+  width: 130px;
+}
+
+.header_class {
+  background-color: black;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+.header_class a {
+  color: rgb(247, 243, 243);
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.header_class a:hover {
+  color: rgb(175, 177, 194);
+}
+
+.telefono {
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* HERO */
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1600&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* botón */
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border-radius: 10px;
+  border: solid 3px rgb(21, 70, 112);
+  background-color: rgb(8, 15, 7);
+  color: aqua;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(189, 124, 124, 0.9);
+}
+
+.hero button:hover {
+  background-color: rgb(210, 224, 215);
+}
+
+.hero button:active {
+  background-color: rgb(205, 211, 199);
+}
+
+/* responsive */
+
+@media (max-width: 760px) {
+  .orientacion {
+    flex-direction: column;
+  }
+
+  .header_class {
+    gap: 20px;
+  }
+
+  ul.orientacion {
+    gap: 15px;
+  }
+}
